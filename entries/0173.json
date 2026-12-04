@@ -1,0 +1,16 @@
+{
+  "title": "The Miner Who Invented Modern Seismology",
+  "date": "July 1880",
+  "location": "Tokyo, Japan",
+  "era": "Modern",
+  "topic_tags": [
+    "seismology",
+    "engineering",
+    "disaster preparedness"
+  ],
+  "event_summary": "On the morning of February 22, 1880, a sharp earthquake struck Yokohama, rattling the homes of foreign residents and Japanese alike. British mining engineer John Milne, who had come to Japan to teach at the Imperial College of Engineering, was so shaken that he devoted the next months to designing and building the first reliable horizontal pendulum seismograph, completing a working prototype by mid-1880. He then persuaded the Japanese government to fund the world's first nationwide network of seismic observation stations, creating the Seismological Society of Japan \u2014 the first organization anywhere dedicated entirely to earthquake science.",
+  "why_forgotten": "Milne was a foreign mining engineer in Meiji Japan, neither a famous physicist nor a Japanese national hero, so he fell between the cracks of both British and Japanese historical narratives. Japan's later nationalist historiography preferred to credit purely domestic scientific achievements, while British histories of science focused on laboratory discoveries rather than field instrumentation. His seismograph was eventually superseded by later designs, further dimming his personal legacy.",
+  "why_it_matters": "Milne's network became the template for every modern seismological monitoring system on Earth, from the USGS to Japan's current earthquake early warning system that sends alerts to millions of smartphones seconds before shaking hits. His insistence that earthquakes could be systematically measured and predicted through instrumentation \u2014 rather than treated as divine punishment \u2014 fundamentally transformed how governments plan building codes, emergency response, and urban development in seismically active regions worldwide.",
+  "entry_number": 173,
+  "date_added": "2026-12-04"
+}
