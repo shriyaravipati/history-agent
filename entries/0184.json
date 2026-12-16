@@ -1,0 +1,16 @@
+{
+  "title": "The Librarian Who Invented Modern Epidemiology",
+  "date": "June 1854",
+  "location": "London, England",
+  "era": "Modern",
+  "topic_tags": [
+    "public health",
+    "data visualization",
+    "urban planning"
+  ],
+  "event_summary": "William Farr, a largely self-taught statistician working as a compiler of abstracts at the General Register Office, had spent years building an unprecedented system for classifying causes of death across England. During the 1854 cholera outbreak in London, his meticulous mortality tables\u2014organized by district, water source, and elevation\u2014provided the statistical backbone that proved contaminated water, not foul air, was killing thousands. While John Snow famously mapped the Broad Street pump, it was Farr's decades of unglamorous tabulation and his eventual conversion from miasma theory that gave the waterborne hypothesis its irrefutable statistical foundation.",
+  "why_forgotten": "John Snow's pump-handle story became a tidy parable for public health textbooks, overshadowing Farr's slower, less dramatic contribution. Farr himself initially resisted Snow's theory, making his story messier and less appealing for heroic narratives. His work as a government clerk lacked the romance of a physician knocking on doors during an epidemic.",
+  "why_it_matters": "Farr's classification system for causes of death became the direct ancestor of the International Classification of Diseases (ICD), still used by every hospital and health ministry on Earth today. His methods of tracking mortality by geography, occupation, and social condition invented the template for modern epidemiological surveillance\u2014the same framework that tracked COVID-19 centuries later. Without his insistence that death records be standardized and analyzed statistically, public health as a data-driven science might have been delayed by generations.",
+  "entry_number": 184,
+  "date_added": "2026-12-16"
+}
