@@ -1,0 +1,16 @@
+{
+  "title": "The Chemist Who Invented Synthetic Fertilizer",
+  "date": "July 1909",
+  "location": "Karlsruhe, Germany",
+  "era": "Modern",
+  "topic_tags": [
+    "chemistry",
+    "agriculture",
+    "population growth"
+  ],
+  "event_summary": "On July 2, 1909, Fritz Haber demonstrated to representatives of BASF a tabletop apparatus that synthesized ammonia directly from atmospheric nitrogen and hydrogen gas under high pressure. His assistant Robert Le Rossignol had built the critical high-pressure reactor, and engineer Carl Bosch would later scale the process industrially. This single laboratory demonstration unlocked the ability to manufacture cheap nitrogen fertilizer from thin air, breaking agriculture's ancient dependence on natural nitrogen sources like guano and crop rotation.",
+  "why_forgotten": "Haber's legacy was poisoned\u2014almost literally\u2014by his later enthusiastic development of chlorine gas weapons in World War I, which overshadowed the fertilizer breakthrough. The Haber-Bosch process became so ubiquitous so quickly that people forgot there was ever a moment when it didn't exist, much like forgetting the invention of running water. Additionally, the quiet, incremental nature of agricultural chemistry never captured public imagination the way dramatic inventions did.",
+  "why_it_matters": "Roughly half the nitrogen atoms in every living human body today passed through the Haber-Bosch process\u2014it is estimated that without synthetic fertilizer, the Earth could sustain only about 3.5 billion people instead of the current 8 billion. This single reaction quietly became the most consequential chemical process in human history, underpinning global food security while simultaneously driving nitrate pollution, dead zones in oceans, and greenhouse gas emissions that shape climate policy debates today.",
+  "entry_number": 189,
+  "date_added": "2026-12-20"
+}
