@@ -1,0 +1,16 @@
+{
+  "title": "The Convict Who Invented Modern Fingerprinting",
+  "date": "July 1858",
+  "location": "Hooghly district, Bengal, British India",
+  "era": "Modern",
+  "topic_tags": [
+    "forensic science",
+    "colonial administration",
+    "identity"
+  ],
+  "event_summary": "William James Herschel, a young British magistrate in Jungipara, Bengal, pressed a local contractor named Rajyadhar Konai to stamp his handprint on the back of a contract \u2014 initially to intimidate him into honoring it. But Herschel noticed the ridge patterns were unique and permanent, and over the next two decades systematically collected prints from pensioners, prisoners, and civil registrants across the district, proving that fingerprints did not change with age. By 1877, he had implemented the world's first institutional fingerprint identification system at the Hooghly jail and pension offices to prevent fraud and impersonation.",
+  "why_forgotten": "Credit was later diverted to Francis Galton and Scotland Yard's Edward Henry, who systematized fingerprinting for European police forces in the 1890s and received knighthoods and fame. Herschel's decades of quiet administrative work in rural Bengal \u2014 and the unnamed Indian clerks and subjects who actually provided the data \u2014 were relegated to footnotes. Colonial hierarchies ensured that innovation originating in the periphery was rebranded as metropolitan genius.",
+  "why_it_matters": "Fingerprint identification became the backbone of modern criminal justice, border control, and civil identity systems worldwide. Every biometric passport, smartphone fingerprint scanner, and criminal database traces its conceptual origin to Herschel's realization on a dusty contract in Bengal. The episode also foreshadows ongoing debates about surveillance, consent, and the extraction of biometric data from colonized and marginalized populations.",
+  "entry_number": 196,
+  "date_added": "2026-12-27"
+}
