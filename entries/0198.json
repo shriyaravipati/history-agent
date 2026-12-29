@@ -1,0 +1,16 @@
+{
+  "title": "The Translator Who Invented Modern Algebra",
+  "date": "820 AD",
+  "location": "Baghdad, Abbasid Caliphate (modern Iraq)",
+  "era": "Medieval",
+  "topic_tags": [
+    "mathematics",
+    "translation_movement",
+    "Islamic_Golden_Age"
+  ],
+  "event_summary": "In approximately 820 AD, the Khwarezmian scholar Muhammad ibn Musa al-Khwarizmi, working in the House of Wisdom in Baghdad under Caliph al-Ma'mun, completed his treatise 'Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala.' The book was not merely a collection of problems but a systematic framework for solving equations through abstract manipulation of symbols \u2014 a method he called 'al-jabr' (restoration), from which the word 'algebra' derives. Crucially, al-Khwarizmi wrote the work not for scholars but for practical use: inheritance disputes under Islamic law, land surveying, and commercial transactions, making abstract mathematics accessible to bureaucrats and merchants.",
+  "why_forgotten": "Western mathematical education typically credits Greek geometry as the foundation of modern math, leaping from Euclid to the European Renaissance with little acknowledgment of the centuries of Islamic scholarship that bridged them. When al-Khwarizmi's work was translated into Latin in the 12th century by Robert of Chester, it was absorbed into European tradition so thoroughly that its origins were obscured. His very name was Latinized into 'Algoritmi,' giving us the word 'algorithm' \u2014 yet few people connect that ubiquitous modern term to a specific person in 9th-century Baghdad.",
+  "why_it_matters": "Every algorithm running on every computer, every piece of encryption protecting online banking, every machine learning model \u2014 all descend conceptually from al-Khwarizmi's systematic approach to solving problems through defined procedural steps. His algebra gave humanity a universal mathematical language that transcended geometry's reliance on physical shapes, enabling everything from modern engineering to quantum physics. Without his insistence that mathematics could be systematized into repeatable abstract procedures, the entire architecture of the digital age would lack its conceptual foundation.",
+  "entry_number": 198,
+  "date_added": "2026-12-29"
+}
