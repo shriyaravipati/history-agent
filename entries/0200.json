@@ -1,0 +1,16 @@
+{
+  "title": "The Farmer Who Invented Modern Weather Forecasting",
+  "date": "November 1854",
+  "location": "France",
+  "era": "Modern",
+  "topic_tags": [
+    "meteorology",
+    "science",
+    "military history"
+  ],
+  "event_summary": "On November 14, 1854, a devastating storm in the Black Sea destroyed French and British warships during the Crimean War, sinking the supply ship Henri IV and crippling the siege of Sevastopol. French astronomer Urbain Le Verrier, at Napoleon III's urging, retroactively tracked the storm's path across Europe by collecting weather observations from farmers, postmasters, and amateur observers in rural stations scattered across the continent. He demonstrated the storm could have been predicted two days in advance, convincing the French government to establish the first national telegraphic weather warning service by February 1855.",
+  "why_forgotten": "Le Verrier is remembered, if at all, for co-discovering Neptune\u2014his weather work is treated as a footnote. The critical role of anonymous rural observers\u2014farmers and village postmasters who had been meticulously recording barometric readings for years without recognition\u2014was erased from the narrative. Military embarrassment over the preventable losses at Balaklava also discouraged detailed public discussion of the storm's catastrophic impact on the war effort.",
+  "why_it_matters": "Le Verrier's proof that storms travel predictably across geography created the conceptual foundation for every modern weather forecast, hurricane warning, and climate monitoring system. The network he assembled became the template for international meteorological cooperation, eventually spawning the World Meteorological Organization. Every time a smartphone delivers a five-day forecast or a government issues a cyclone evacuation order, it traces directly to a French astronomer interrogating farm ledgers about a Black Sea disaster.",
+  "entry_number": 200,
+  "date_added": "2026-12-31"
+}
